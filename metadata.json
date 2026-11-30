@@ -1,0 +1,6 @@
+{
+  "name": "RotaLog — Controle de Rotas",
+  "description": "Planilha interativa e amigável ao celular para controle de rotas de entregas de caminhão, adicionais de domingo e feriado, fechamento quinzenal e exportação pronta para Google Sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
